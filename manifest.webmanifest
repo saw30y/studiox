@@ -1,0 +1,17 @@
+{
+  "name": "StudioX Expert Photo Video Studio",
+  "short_name": "StudioX",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a1020",
+  "theme_color": "#0b1020",
+  "description": "Expert local-first photo and multi-clip video creator studio",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
